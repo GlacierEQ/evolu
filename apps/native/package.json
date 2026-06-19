@@ -28,7 +28,7 @@
     "react-native-picker-select": "^8.1.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.2",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-private-methods": "^7.22.5",
     "eslint": "^8.52.0",
     "eslint-config-evolu": "workspace:*",
